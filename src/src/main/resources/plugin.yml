@@ -1,0 +1,17 @@
+name: RestockStorage
+version: '2.5'
+main: com.example.restockstorage.RestockStorage
+api-version: '1.21'
+description: Перезарядка хранилищ испытаний
+authors: [arino4ka110]
+folia-supported: true
+
+commands:
+  restock:
+    description: Основная команда управления перезарядкой хранилищ.
+    usage: /restock [time|storage]
+    permission: restockstorage.admin
+
+permissions:
+  restockstorage.admin:
+    default: op
